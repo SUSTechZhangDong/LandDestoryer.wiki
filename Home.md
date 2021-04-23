@@ -27,3 +27,18 @@ The "self-developed" agricultural automatic driving system is widely used in var
 3. Job data can be checked
 
 4. Autonomous obstacle avoidance
+## product features
+### outstanding performance
+It supports GPS, GLONASS, and Beidou satellite signals to help agricultural machinery achieve centimeter-level precise positioning, with an operating accuracy of up to ±2.5cm. The torque reserve is more than 25%.
+The front axle for both water and dry use can also be equipped with narrow track, air pump and other configurations.
+The standard gear is 12F/12R transmission, the main clutch, PTO clutch, forward and backward are all controlled by electro-hydraulic.
+The minimum ground clearance is 450mm, and the minimum turning radius is only 4.0m.
+Lightweight body design, flexible control, high efficiency and low fuel consumption.
+### Autopilot system
+1. Assisted straight driving/fully unmanned automatic driving[1]
+
+2. Obstacle early warning and obstacle avoidance system
+
+3. High precision operation
+
+4. Humanized interactive interface
