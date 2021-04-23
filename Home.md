@@ -13,3 +13,17 @@ But farm in the future will be no one farm, will need a lot of agricultural robo
 ### market expectation
 At present, agricultural robots have become a hot spot in the world, and the CAGR of AI application in agriculture is 22.68 percent from 2017 to 2021, according to the analysis.It is estimated to be $11.1 billion in 2020 and $30.8 billion in 2025, mainly including agricultural drones, unmanned tractors, intelligent harvesters, intelligent weeding machines, milking robots, agricultural automation and control systems, etc.The wide application of agricultural robots is an important factor for the rapid development of artificial intelligence agricultural market.At present, China's agricultural robot research output has surpassed that of the United States, with a focus on harvesting and picking robots.
 ## project vision（愿景）
+Adhering to the purpose of "connecting and releasing productivity, benefiting all mankind", the project products have powerful functions, and are preinstalled with the system of independent research and development, which can increase the total unmanned operation, achieve cost reduction and income increase, and profit for the tiller and benefit for the farmer.
+## product positioning
+Our product plans to use a hydraulic power source to drive the track, and with visual feedback device, to achieve a series of functions centered on farmland. We plan to optimize the performance of the robot and improve the operability and practicability of the robot function through multiple iterations.
+The utility model is a miniature tracked agricultural robot, which has the advantages of good passability, strong applicability, small turning radius and can turn in situ, unmanned automatic control, remote control and manual control, etc., and is designed to solve the shortage of the existing technology.
+## applycation scenarios
+The "self-developed" agricultural automatic driving system is widely used in various industries, such as agriculture, forestry, orchard, animal husbandry, fishery and so on.In the field of agriculture, the system is suitable for many brands of tractors, transplanters, plant protection machines, harvesters and other agricultural machinery, in plowing, transplanting, sowing, fertilization, spraying and harvesting occasions, committed to helping practitioners to reduce costs and increase income.
+## product function
+1. RTK precise positioning
+
+2. Intelligent path planning
+
+3. Job data can be checked
+
+4. Autonomous obstacle avoidance
