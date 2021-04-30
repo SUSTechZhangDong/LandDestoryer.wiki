@@ -14,9 +14,13 @@ The revolution in agricultural technology began with the "Animal Power" of "Agri
 >However, following European agricultural machinery in 2017, the next step in "Agriculture 5.0" will include digitally integrated enterprises, which rely on production processes using robots and some forms of artificial intelligence.
 
 At the same time, based on the concept of future manufacturing, the development of Agriculture 4.0 is parallel to that of Industry 4.0.Like Industry 4.0, Agriculture 4.0 represents a combination of internal and external interactions of agricultural operations, providing digital information on all agricultural sectors and processes.
-Even in agriculture, as in the industrial sector, the 4.0 Revolution represents a great opportunity to consider changes and uncertainties in the agri-food production chain.
+
+`Even in agriculture, as in the industrial sector, the 4.0 Revolution represents a great opportunity to consider changes and uncertainties in the agri-food production chain.`
+
 As a result of the integration and integration of production technology and equipment, information and communication systems, data and services in the network infrastructure, factories become smarter, more efficient, safer and more environmentally sustainable.
-To remain competitive in the marketplace, smart farms must be able to adapt to these changes automatically and in real time.
+
+~~To remain competitive in the marketplace, smart farms must be able to adapt to these changes automatically and in real time.~~
+
 One of the main requirements that needs to be met is continuous communication between the market and production and within the business itself.
 Virtualization is the way to effectively connect all participants in this continuous, data-rich communication.[1]
 Intelligent agricultural robot is a typical development direction in the era of Agriculture 4.0.Agricultural robot refers to a kind of agricultural products as the operating object, and has some human information perception and body movement functions. It is a reproducible and programmable flexible automation or semi-automation equipment that integrates a variety of disciplines.
