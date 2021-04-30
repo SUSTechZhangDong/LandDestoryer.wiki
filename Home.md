@@ -4,7 +4,7 @@
 Based on concepts such as the Internet of Things, China defines Industry 4.0 in the primary sector as Agriculture 4.0 (or Farming 4.0), and its methodology has been studied in some rural areas.
 
 
-![](https://i1.wp.com/www.hisour.com/wp-content/uploads/2018/10/Agricultural-robot.jpg?fit=960%2C640&ssl=1)
+![one agriculture robot issue](https://i1.wp.com/www.hisour.com/wp-content/uploads/2018/10/Agricultural-robot.jpg?fit=960%2C640&ssl=1)
 
 
 
