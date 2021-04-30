@@ -2,7 +2,12 @@
 ## project introduction
 ### background of the whole world
 Based on concepts such as the Internet of Things, China defines Industry 4.0 in the primary sector as Agriculture 4.0 (or Farming 4.0), and its methodology has been studied in some rural areas.
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi1.wp.com%2Fwww.hisour.com%2Fwp-content%2Fuploads%2F2018%2F10%2FAgricultural-robot.jpg%3Ffit%3D960%252C640%26ssl%3D1&imgrefurl=https%3A%2F%2Fwww.hisour.com%2Fagricultural-robot-40798%2F&tbnid=sykulEmlY6e2vM&vet=12ahUKEwjY1c3ixaXwAhVYBc0KHRX2BQUQMygDegUIARDPAQ..i&docid=yCKKXkegpraiaM&w=960&h=640&q=agriculture%20robot&hl=en&ved=2ahUKEwjY1c3ixaXwAhVYBc0KHRX2BQUQMygDegUIARDPAQ)
+
+
+![](https://i1.wp.com/www.hisour.com/wp-content/uploads/2018/10/Agricultural-robot.jpg?fit=960%2C640&ssl=1)
+
+
+
 Correspondingly, the agricultural revolution can also be hypothesized, which is closely related to recent innovations in the industrial sector.
 The revolution in agricultural technology began with the "Animal Power" of "Agriculture 1.0".The internal combustion engine then defined "agriculture 2.0";A few years ago, with the introduction of military GPS signals to the public, and the advent of navigation systems and precision agriculture, "Agriculture 3.0" took shape. 
 Today, it is the "Agriculture 4.0" era of farm activities and cloud connections.
