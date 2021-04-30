@@ -10,8 +10,9 @@ Based on concepts such as the Internet of Things, China defines Industry 4.0 in 
 
 Correspondingly, the agricultural revolution can also be hypothesized, which is closely related to recent innovations in the industrial sector.
 The revolution in agricultural technology began with the "Animal Power" of "Agriculture 1.0".The internal combustion engine then defined "agriculture 2.0";A few years ago, with the introduction of military GPS signals to the public, and the advent of navigation systems and precision agriculture, "Agriculture 3.0" took shape. 
-Today, it is the "Agriculture 4.0" era of farm activities and cloud connections.
-However, following European agricultural machinery in 2017, the next step in "Agriculture 5.0" will include digitally integrated enterprises, which rely on production processes using robots and some forms of artificial intelligence.
+>Today, it is the "Agriculture 4.0" era of farm activities and cloud connections.
+>However, following European agricultural machinery in 2017, the next step in "Agriculture 5.0" will include digitally integrated enterprises, which rely on production processes using robots and some forms of artificial intelligence.
+
 At the same time, based on the concept of future manufacturing, the development of Agriculture 4.0 is parallel to that of Industry 4.0.Like Industry 4.0, Agriculture 4.0 represents a combination of internal and external interactions of agricultural operations, providing digital information on all agricultural sectors and processes.
 Even in agriculture, as in the industrial sector, the 4.0 Revolution represents a great opportunity to consider changes and uncertainties in the agri-food production chain.
 As a result of the integration and integration of production technology and equipment, information and communication systems, data and services in the network infrastructure, factories become smarter, more efficient, safer and more environmentally sustainable.
