@@ -1,7 +1,7 @@
 # Land Destoryer
 ## project introduction
 ### background of the whole world
-Based on concepts such as the Internet of Things, China defines Industry 4.0 in the primary sector as Agriculture 4.0 (or Farming 4.0), and its methodology has been studied in some rural areas.
+Based on concepts such as the Internet of Things, China defines ***Industry 4.0*** in the primary sector as **Agriculture 4.0** (or *Farming 4.0*), and its methodology has been studied in some rural areas.
 
 
 ![one agriculture robot issue](https://i1.wp.com/www.hisour.com/wp-content/uploads/2018/10/Agricultural-robot.jpg?fit=960%2C640&ssl=1)
@@ -70,23 +70,30 @@ Lightweight body design, flexible control, high efficiency and low fuel consumpt
 ## development direction
 
 ## team members
-### Chassis department:
 
-Department member: Gong Xinglin, Cai Yuhang, Tan Buntong, Wang Shaofei, Zhan Zejin, Yang Hao.
-Department mission: Communicate between other departments and integrate different functional parts onto the chassis to realize moving.
-###Electronic control department:
-Department member: Sun Ruoyu, Wang Hanyu, Cui Haotian, Zhu Hongkang, Li Hui
-Department mission: Using Arduino to realize turning, E-stop, and gear shifting of the chassis.
+|Chassis department||
+|-----|:-----:|
+| Department member | Gong Xinglin, Cai Yuhang, Tan Buntong, Wang Shaofei, Zhan Zejin, Yang Hao. |
+|Department mission|Communicate between other departments and integrate different functional parts onto the chassis to realize moving.|
 
-### Vision department:
-Department member: Liu Jiahe, Lu Kai, Liu Yanjing, Li Yangyuan, Huang Zhun, He Deshu
-Department mission: Using UWB positioning system to realize real-time location transmission; using laser radar to realize accurate ranging and obstacle avoidance; using the binocular camera to realize the transmission of video signals; and assist in ranging and obstacle avoidance. 
+|Electronic control department||
+|-----|:-----:|
+|Department member|Sun Ruoyu, Wang Hanyu, Cui Haotian, Zhu Hongkang, Li Hui|
+|Department mission|Using Arduino to realize turning, E-stop, and gear shifting of the chassis.|
 
-### Hydraulic department:
-Department member: Yuan Fangzheng, Liu Qixiao, Zhang Guodong
-Department mission: Assemble and drive the plough used for plowing.
-Document department:
-Department member: Sui Xiaodi, Zhang Ziyi 
-Department mission: Record each department member's work and the development of the project, propagandize the project through different media.
+|Vision department||
+|-----|:-----:|
+|Department member|Liu Jiahe, Lu Kai, Liu Yanjing, Li Yangyuan, Huang Zhun, He Deshu|
+|Department mission|Using UWB positioning system to realize real-time location transmission; using laser radar to realize accurate ranging and obstacle avoidance; using the binocular camera to realize the transmission of video signals; and assist in ranging and obstacle avoidance. |
+
+|Hydraulic department||
+|-----|:-----:|
+|Department member| Yuan Fangzheng, Liu Qixiao, Zhang Guodong|
+|Department mission|Assemble and drive the plough used for plowing.|
+
+|Document department||
+|-----|:-----:|
+|Department member|Sui Xiaodi, Zhang Ziyi| 
+|Department mission|Record each department member's work and the development of the project, propagandize the project through different media.|
 
 # THANK YOU FOR YOUR READING!
