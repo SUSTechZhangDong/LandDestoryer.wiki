@@ -9,8 +9,7 @@
 
 
 
-## 软件部分展示
-YdLIDRA X2L 激光传感器
+## 软件部分展示-YdLIDRA X2L 激光传感器
 
 ![Tux, the Linux mascot](D:\download for LanMuci\last course)
 * 目标：实时扫描并获取障碍物坐标信息；
@@ -20,6 +19,9 @@ YdLIDRA X2L 激光传感器
 * 效果
 Python实时作图
   （树莓派）
+## 软件部分展示 – 双目摄像头
+
+
 
 
 
