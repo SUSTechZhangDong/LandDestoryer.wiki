@@ -1,3 +1,4 @@
+# CONNACT HERE
 - [Land Destoryer](#land-destoryer)
   * [project introduction](#project-introduction)
     + [background of the whole world](#background-of-the-whole-world)
@@ -14,7 +15,8 @@
   * [team members](#team-members)
 - [THANK YOU FOR YOUR READING!](#thank-you-for-your-reading-)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+thanks for [GitHub Wiki TOC generator](https://ecotrust-canada.github.io/markdown-toc/)
+
 
 # Land Destoryer
 ## project introduction
