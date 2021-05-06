@@ -95,7 +95,7 @@ Lightweight body design, flexible control, high efficiency and low fuel consumpt
 
 ## team members
 ***
-Chassis department
+this part introduce all the team members for you.
 |Chassis department||
 |-----|:-----:|
 | Department member | Gong Xinglin, Cai Yuhang, Tan Buntong, Wang Shaofei, Zhan Zejin, Yang Hao. |
