@@ -1,4 +1,4 @@
-# CONNACT HERE
+# CONNACT THERE
 - [Land Destoryer](#land-destoryer)
   * [project introduction](#project-introduction)
     + [background of the whole world](#background-of-the-whole-world)
