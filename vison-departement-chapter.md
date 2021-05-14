@@ -3,7 +3,7 @@
 * 通过激光传感器的数据分辨前方障碍物，实现避障
 * 树莓派与PC端实时视频数据传输
 * 远程控制远程反馈
-
+![kuku](https://img-blog.csdnimg.cn/20210514162559114.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0xhbk11Y2k=,size_16,color_FFFFFF,t_70)
 # 硬件
 完成所有部件的组装连接
 测试了所有部件的可用性
